@@ -1016,6 +1016,23 @@ button {
 }
 
 }
+
+@media (max-width: 600px) {
+  .zome-intro-grid {
+    grid-template-columns: 1fr;
+    gap: 64px;
+  }
+
+  .zome-intro .zome-structure-image {
+    margin-top: 28px;
+  }
+
+  .zome-intro .zome-structure-image img {
+    width: 100%;
+    max-width: 420px;
+    height: auto;
+  }
+}
 /* ==============================
    Zome Detail
 ============================== */
@@ -1028,6 +1045,33 @@ button {
 .zome-gallery .section-inner {
   width: min(1100px, 90%);
   margin: 0 auto;
+}
+
+.zome-intro-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: start;
+}
+
+.zome-intro-text {
+  padding-top: 0;
+}
+
+.zome-intro .zome-structure {
+  margin: 0;
+  display: block;
+}
+
+.zome-intro .zome-structure-image {
+  margin-bottom: 28px;
+}
+
+.zome-intro .zome-structure-image img {
+  width: 100%;
+  max-width: 420px;
+  height: auto;
+  display: block;
 }
 
 .zome-intro h1 {
@@ -1439,4 +1483,9 @@ button {
     width: 100%;
   }
 
+}
+@media (max-width: 600px) {
+  .zome-intro .zome-intro-grid {
+    grid-template-columns: 1fr;
+  }
 }
