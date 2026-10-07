@@ -1017,22 +1017,6 @@ button {
 
 }
 
-@media (max-width: 600px) {
-  .zome-intro-grid {
-    grid-template-columns: 1fr;
-    gap: 64px;
-  }
-
-  .zome-intro .zome-structure-image {
-    margin-top: 28px;
-  }
-
-  .zome-intro .zome-structure-image img {
-    width: 100%;
-    max-width: 420px;
-    height: auto;
-  }
-}
 /* ==============================
    Zome Detail
 ============================== */
@@ -1047,20 +1031,23 @@ button {
   margin: 0 auto;
 }
 
-.zome-intro-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 80px;
-  align-items: start;
-}
-
 .zome-intro-text {
   padding-top: 0;
 }
 
 .zome-intro .zome-structure {
   margin: 0;
-  display: block;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: start;
+}
+
+.zome-intro .zome-structure-text h2 {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 36px;
+  font-weight: 400;
+  margin-bottom: 24px;
 }
 
 .zome-intro .zome-structure-image {
@@ -1096,43 +1083,6 @@ button {
 
 .zome-gallery {
   padding: 40px 24px 120px;
-}
-/* Zome Structure */
-
-.zome-structure {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 64px;
-  align-items: center;
-  margin-top: 120px;
-}
-
-.zome-structure-image img {
-  display: block;
-  width: 100%;
-  height: auto;
-}
-
-.zome-structure-text h2 {
-  font-family: "Cormorant Garamond", serif;
-  font-size: 36px;
-  font-weight: 400;
-  margin-bottom: 24px;
-}
-
-.zome-structure-text p {
-  line-height: 2;
-}
-
-
-@media (max-width: 768px) {
-
-  .zome-structure {
-    grid-template-columns: 1fr;
-    gap: 32px;
-    margin-top: 80px;
-  }
-
 }
 
 .gallery-wide {
@@ -1207,6 +1157,11 @@ button {
 .works-link {
   font-size: 28px;
   padding: 22px 0;
+}
+
+.zome-intro .zome-structure {
+  grid-template-columns: 1fr;
+  gap: 32px;
 }
 
 }
