@@ -395,6 +395,7 @@ button {
 
 .zome-player {
   display: block;
+  pointer-events: none;
   width: 100%;
   /* 支給映像 1280×720 の上下92pxずつの黒帯を表示枠から除く */
   aspect-ratio: 1280 / 536;
