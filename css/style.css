@@ -364,27 +364,46 @@ button {
 ========================= */
 
 .zome-section {
-  padding: 140px 0;
+  padding: 112px 0;
+}
+
+.zome-section .section-inner {
+  width: 100%;
+}
+
+.zome-section .zome-heading,
+.zome-section .zome-image-wrap,
+.zome-section .zome-text {
+  width: min(1180px, calc(100% - 48px));
+  max-width: none;
+  margin-inline: auto;
 }
 
 .zome-heading {
-  margin-bottom: 70px;
+  margin-bottom: 48px;
 }
 
 .zome-content {
   display: grid;
-  grid-template-columns: minmax(0, 1.15fr) minmax(300px, 0.85fr);
-  align-items: center;
-  gap: clamp(40px, 5vw, 70px);
+  grid-template-columns: minmax(0, 1fr);
+  gap: clamp(32px, 4vw, 60px);
 }
 
 .zome-image-wrap {
   overflow: hidden;
-  border-radius: 2px;
 }
 
-.zome-image {
-    object-fit: cover;
+.zome-player {
+  display: block;
+  width: 100%;
+  /* 支給映像 1280×720 の上下92pxずつの黒帯を表示枠から除く */
+  aspect-ratio: 1280 / 536;
+  object-fit: cover;
+  background: #000;
+}
+
+.zome-player:fullscreen {
+  object-fit: contain;
 }
 
 .zome-text {
@@ -397,6 +416,28 @@ button {
 
 .zome-text p {
   margin: 0 0 24px;
+}
+
+@media (min-width: 901px) {
+  .zome-section .zome-heading,
+  .zome-section .zome-image-wrap,
+  .zome-section .zome-text {
+    width: 70%;
+    margin-inline: auto;
+  }
+
+  .zome-section .zome-text {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    justify-content: space-between;
+    align-items: flex-start;
+  }
+
+  .zome-section .zome-text p,
+  .zome-section .zome-text .text-link {
+    margin: 0;
+  }
 }
 
 .text-link {
@@ -843,9 +884,6 @@ button {
     left: 24px;
   }
 
-  .zome-content {
-    grid-template-columns: 1fr;
-  }
 
   .works-grid {
     grid-template-columns: 1fr;
@@ -969,7 +1007,13 @@ button {
   }
 
   .zome-heading {
-    margin-bottom: 45px;
+    margin-bottom: 32px;
+  }
+
+  .zome-section .zome-heading,
+  .zome-section .zome-image-wrap,
+  .zome-section .zome-text {
+    width: calc(100% - 36px);
   }
 
   .zome-content {
