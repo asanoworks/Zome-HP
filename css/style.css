@@ -1195,14 +1195,16 @@ button {
   }
 
   .works-links {
-  width: 92%;
-  margin: 72px auto 0;
-}
+    width: 92%;
+    margin: 72px auto 0;
+    flex-wrap: wrap;
+    column-gap: 8px;
+  }
 
-.works-link {
-  font-size: 28px;
-  padding: 22px 0;
-}
+  .works-link {
+    font-size: clamp(18px, 7.2vw, 28px);
+    padding: 22px 0;
+  }
 
 .zome-intro .zome-structure {
   grid-template-columns: 1fr;
